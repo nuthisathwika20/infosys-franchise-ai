@@ -11,13 +11,45 @@ Milestone4/
 ├── docker-compose.yml
 ├── docker-compose.gpu.yml
 ├── entrypoint.sh
+├── .dockerignore
 ├── .env.example
 ├── requirements.txt
-├── README.md
 ├── taught_questions.csv
+├── README.md
 ├── Presentation.pptx
 ├── Presentation.pdf
-└── screenshots/
+├── CPU_Optimization.ipynb
+├── GPU_Optimization.ipynb
+├── alts.py
+├── analyst.py
+├── authx.py
+├── blocks.py
+├── config.py
+├── copilot.py
+├── copilot_pro.py
+├── data_feeder.py
+├── db.py
+├── domain_franchise.py
+├── entities.py
+├── gpu.py
+├── hardening.py
+├── intent_router.py
+├── kb_pack.py
+├── lang_pack.py
+├── live_engine.py
+├── live_rbac.py
+├── llm_engine.py
+├── screenshots/
+│   ├── docker_status.png
+│   ├── docker_resources.png
+│   ├── docker_images.png
+│   ├── application.png
+│   ├── off_mode.png
+│   └── taught_questions.png
+└── [other project files, if present]
+```
+
+**Note:** All application Python files are placed directly inside `Milestone4/`; there is no separate `app/` folder.
 ```
 
 ## 3. Docker Setup
