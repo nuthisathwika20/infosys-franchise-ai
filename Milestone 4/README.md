@@ -169,9 +169,6 @@ Build the image and start the application in the background:
 docker compose up --build -d
 ```
 
-<img width="1436" height="791" alt="image" src="https://github.com/user-attachments/assets/aaf8992a-95e4-4eb0-a029-8695d86b15f3" />
-
-
 Check the service status:
 
 ```powershell
@@ -493,7 +490,7 @@ Then open <http://localhost:8000> and verify the application and model status un
 | **Ajay D** | AI Copilot | Worked on Copilot tuning and answer behaviour | Users & access UI refinement. |
 | **Nishanth** | Agent simulation and integration | Improved agent simulations and integrated the Milestone-2 work into the combined application. |
 | **Mogitha B** | Copilot teaching and domain Q&A | Prepared and taught 200+ questions that the Copilot had previously been unable to answer. | 
-| **Nuthi Sathwika** | UI Enhancement & Presentation |
+| **Nuthi Sathwika** | UI Enhancement & Presentation |UI enhancement, design improvements, and presentation preparation.|
 
 | **Mentor** | `Mohamed Sipli M`
 
