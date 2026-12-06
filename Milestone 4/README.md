@@ -5,7 +5,6 @@ FranchiseOps AI is a franchise-operations application packaged as a Docker servi
 > **Platform:** Windows 10/11 + Docker Desktop (WSL 2 backend)  
 > **Default service:** `app`  
 > **Container port:** `8000`
-
 ---
 
 ## 1. What this deployment contains
