@@ -255,7 +255,7 @@ flowchart TB
 ## 9. Repository structure
 
 The repository is organised by internship milestone. The root README and screenshot evidence are maintained at the repository root; the Docker application is under `Milestone-4/`.
-
+```
 infosys-franchise-ai/
 ├── README.md                         # This repository-wide guide
 ├── LICENSE                           # MIT licence
