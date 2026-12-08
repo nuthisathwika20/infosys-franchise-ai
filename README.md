@@ -256,14 +256,13 @@ flowchart TB
 
 The repository is organised by internship milestone. The root README and screenshot evidence are maintained at the repository root; the Docker application is under `Milestone-4/`.
 
-```text
 infosys-franchise-ai/
 ├── README.md                         # This repository-wide guide
 ├── LICENSE                           # MIT licence
 ├── Milestone 1/                      # Earlier milestone submission
-├── Milestone-2/                       # Milestone 2 notebook and evidence
-├── Milestone-3/                       # RAG builder, app notebook and evidence
-├── Milestone-4/                       # Current Docker application
+├── Milestone-2/                      # Milestone 2 notebook and evidence
+├── Milestone-3/                      # RAG builder, app notebook and evidence
+├── Milestone-4/                      # Current Docker application
 │   ├── app/                           # FastAPI, agents, Copilot, UI and simulators
 │   ├── Dockerfile
 │   ├── docker-compose.yml
@@ -274,10 +273,51 @@ infosys-franchise-ai/
 │   ├── .dockerignore
 │   ├── README.md                      # Milestone 4 Docker-specific instructions
 │   └── taught_questions_expanded.csv  # 260 Q&A rows (import into the DB)
-├── screenshots/                      # Final evaluation screenshots (add locally)
-│   └── README.md                      # Screenshot inventory and naming guide
-└── presentation/                     # Final presentation files (add locally)
-    └── README.md                      # Required PPTX/PDF files and naming guide
+│
+├── screenshots/                       # Project screenshots and evaluation evidence
+│   ├── Authentication/
+│   │   ├── signin.png
+│   │   ├── signup.png
+│   │   └── Forgot_password.png
+│   │
+│   ├── Dashboard/
+│   │   ├── Command_center.png
+│   │   ├── Digital_twin.png
+│   │   ├── Reports.png
+│   │   ├── Notifications.png
+│   │   └── My_profile.png
+│   │
+│   ├── Administration/
+│   │   ├── Admin.png
+│   │   ├── Approvals.png
+│   │   └── Audit_log.png
+│   │
+│   ├── AI_Agents/
+│   │   ├── Audit_Agent.png
+│   │   ├── Inventory_Agent.png
+│   │   ├── Outlets_agent.png
+│   │   ├── Sentiment_agent.png
+│   │   ├── marketing_agent.png
+│   │   └── workforce_agent.png
+│   │
+│   ├── Simulators/
+│   │   ├── Audit_simulator.png
+│   │   ├── Inventory_simulator.png
+│   │   ├── Marketing_simulator.png
+│   │   ├── Outlets_simulator.png
+│   │   ├── Sentiment_simulator.png
+│   │   └── Workforce_simulator.png
+│   │
+│   └── AI_Copilot/
+│       ├── ai_copliot.jpeg
+│       ├── copilot_response.jpeg
+│       ├── copliot_ans_sources.png
+│       ├── copliot_chart ans.png
+│       └── copliot_unknown_ans.png
+│
+└── presentation/                      # Milestone presentation files
+    ├── Milestone-3-Presentation.pptx
+    └── Milestone-4-Final-Presentation.pptx
 ```
 
 The Docker database and Hugging Face cache are held in named volumes and are not part of the Git repository. The `taught_questions_expanded.csv` file is a teaching dataset, not a SQLite database and not proof that those records have already been imported into a particular deployment.
