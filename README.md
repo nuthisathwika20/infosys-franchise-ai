@@ -647,7 +647,15 @@ Save every final screenshot under the repository-root `screenshots/` directory. 
   <tr><td><img src="Screenshots/Inventory_Agent.png" alt="Inventory agent" width="420"></td><td><strong>Inventory agent</strong><br>Shows the inventory agent page.</td></tr>
   <tr><td><img src="Screenshots/marketing_agent.png" alt="Marketing agent" width="420"></td><td><strong>Marketing agent</strong><br>Shows the marketing agent page.</td></tr>
   <tr><td><img src="Screenshots/Sentiment_agent.png" alt="Sentiment agent" width="420"></td><td><strong>Sentiment agent</strong><br>Shows the sentiment and feedback agent page.</td></tr>
-  <tr><td><img src="Screenshots/Audit_Agent.png" alt="Audit agent" width="420"></td><td><strong>Audit agent</strong><br>Shows the audit agent page.</td></tr>
+  <tr>
+  <td width="48%">
+    <img src="Screenshots/Audit_Agent.png" alt="Audit Agent" width="420">
+  </td>
+  <td>
+    <strong>13 — Audit Agent</strong><br>
+    Shows audit inspection results, compliance findings and corrective-action status.
+  </td>
+</tr>
   <tr><td><img src="Screenshots/Digital_twin.png" alt="Digital Twin" width="420"></td><td><strong>Digital Twin</strong><br>Shows the Digital Twin interface.</td></tr>
   <tr><td><img src="Screenshots/Reports.png" alt="Reports page" width="420"></td><td><strong>Reports</strong><br>Shows the reports page.</td></tr>
   <tr><td><img src="Screenshots/Notifications.png" alt="Notifications page" width="420"></td><td><strong>Notifications</strong><br>Shows the in-app notifications page.</td></tr>
