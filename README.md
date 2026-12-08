@@ -316,8 +316,8 @@ infosys-franchise-ai/
 │       └── copliot_unknown_ans.png
 │
 └── presentation/                      # Milestone presentation files
-    ├── Milestone-3-Presentation.pptx
-    └── Milestone-4-Final-Presentation.pptx
+    ├── Milestone3.pptx
+    └── Milestone4.pptx
 ```
 
 The Docker database and Hugging Face cache are held in named volumes and are not part of the Git repository. The `taught_questions_expanded.csv` file is a teaching dataset, not a SQLite database and not proof that those records have already been imported into a particular deployment.
