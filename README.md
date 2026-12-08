@@ -652,7 +652,7 @@ Save every final screenshot under the repository-root `screenshots/` directory. 
     <img src="Screenshots/Audit_Agent.png" alt="Audit Agent" width="420">
   </td>
   <td>
-    <strong>13 — Audit Agent</strong><br>
+    <strong>Audit Agent</strong><br>
     Shows audit inspection results, compliance findings and corrective-action status.
   </td>
 </tr>
