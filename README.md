@@ -664,7 +664,7 @@ Save every final screenshot under the repository-root `screenshots/` directory. 
 </table>
 <table>
   <tr>
-    <td width="48%"><img src="Screenshots/audit_log.png" alt="Audit log" width="420"></td>
+    <td width="48%"><img src="Screenshots/Audit_log.png" alt="Audit log" width="420"></td>
     <td><strong>36 — Audit log</strong><br>Shows recorded user actions, actors, targets and timestamps in the audit trail.</td>
   </tr>
 </table>
