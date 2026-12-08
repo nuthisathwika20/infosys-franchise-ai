@@ -848,5 +848,5 @@ The following contribution summary reflects the milestone contribution notes and
 This project is distributed under the **MIT License**. See the repository's [`LICENSE`](LICENSE) file for the full licence text. Third-party model weights, datasets, source documents and bundled assets may have their own licences and usage conditions; review those separately before redistribution or production use.
 
 ---
-**Deployment instructions:** [Milestone-4/README.md](Milestone-4/README.md)  
-**Teaching data:** [Milestone-4/taught_questions_expanded.csv](Milestone-4/taught_questions_expanded.csv)
+**Deployment instructions:** [Milestone-4/README.md](Milestone 4/README.md)  
+**Teaching data:** [Milestone-4/taught_questions_expanded.csv](Milestone 4/taught_questions_expanded.csv)
