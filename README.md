@@ -802,7 +802,7 @@ The following contribution summary reflects the milestone contribution notes and
 | **Ajay D** | AI Copilot | Worked on Copilot tuning and answer behaviour | Users & access UI refinement. |
 | **Nishanth** | Agent simulation and integration | Improved agent simulations and integrated the Milestone-2 work into the combined application. |
 | **Mogitha B** | Copilot teaching and domain Q&A | Prepared and taught 200+ questions that the Copilot had previously been unable to answer. | 
-| **Nuthi Sathwika** | UI Enhancement & Presentation |
+| **Nuthi Sathwika** | UI Enhancement & Presentation |UI enhancement, design improvements, and presentation preparation. |
 
 | **Mentor** | `Mohamed Sipli M`
 
